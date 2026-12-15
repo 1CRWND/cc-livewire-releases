@@ -14,7 +14,7 @@
 
 ## How updates work
 
-Starting with **0.2.0-preview.2**, enable **CC LIVEWIRE → Auto-update after exit** to check on launch, or choose **Check for updates…** for a one-time check. An available, verified installer runs after you close Livewire normally. Earlier previews need one manual upgrade.
+Starting with **0.2.0-preview.2**, Livewire checks for updates on launch by default. If a newer preview is available, choose **Yes** to download it and install after you close Livewire normally, or **No** to skip it. Turn off **CC LIVEWIRE → Check for updates on launch** at any time. **Check for updates…** is also available for a one-time check. Earlier previews need one manual upgrade.
 
 Windows installers are **not Authenticode-signed**. Windows may show an unknown-publisher warning; do not disable system protection or bypass a managed PC's policy. For subsequent updates, Livewire independently verifies the installer against the project's update key and the release version. A missing or invalid signature is not accepted.
 
