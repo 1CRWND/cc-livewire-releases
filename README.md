@@ -1,23 +1,29 @@
 # CC Livewire
 
-**Node-based motion graphics and compositing for Windows.** Build a scene with shapes, images, and effects; animate it on a keyframe timeline; then render the composition to video.
+CC Livewire is a Windows motion graphics and compositing app. Build the image in a node graph, then decide when things happen on the timeline. A composition can hold several scenes, so you can edit one shot without losing its place against the soundtrack.
 
-[Download a preview](https://github.com/1CRWND/cc-livewire-releases/releases) · [Report a bug](https://github.com/1CRWND/cc-livewire-releases/issues/new/choose) · [Tester guide](TESTING.md)
+[**Download for Windows**](https://github.com/1CRWND/cc-livewire-releases/releases) · [Release notes](https://github.com/1CRWND/cc-livewire-releases/releases) · [Report a problem](https://github.com/1CRWND/cc-livewire-releases/issues/new/choose)
 
-## Install on Windows
+## What can I make with it?
 
-1. Open **Releases** and choose the newest numbered **prerelease** with installer assets. If none are listed, there isn't a downloadable preview yet.
-2. Download **CC-Livewire-Setup.exe** from that release, not the “Source code” archive. Run the installer and open **CC Livewire** from Start.
-3. For a first session, open a built-in snippet from the Livewire logo menu. Save experiments to a new `.CCLW` project.
+- **Animated vector artwork.** Import an SVG as a shape, combine silhouettes with booleans, and animate a fill or a stroke.
+- **Beat-timed sequences.** Select the layers you want to animate, capture a keyframe pattern, and use Live Taps to place it against the music.
+- **Layered composites.** Bring in an image sequence or multilayer EXR, combine passes, apply PostFX, and send the result to the render queue.
 
-**System:** 64-bit Windows and a Direct3D 12-capable GPU. These are tester builds, not stable releases. Back up projects before opening them in a newer preview.
+## Try your first scene
 
-## How updates work
+You'll need **64-bit Windows and a Direct3D 12-capable GPU**. Livewire is in preview: try a copy of an existing project rather than your only copy.
 
-Starting with **0.2.0-preview.2**, Livewire checks for updates on launch by default. If a newer preview is available, choose **Yes** to download it and install after you close Livewire normally, or **No** to skip it. Turn off **CC LIVEWIRE → Check for updates on launch** at any time. **Check for updates…** is also available for a one-time check. Earlier previews need one manual upgrade.
+1. In [Releases](https://github.com/1CRWND/cc-livewire-releases/releases), choose a **prerelease** and download **CC-Livewire-Setup.exe** from **Assets**. The source-code ZIP is not the app. If no installer is listed, a public build is not yet available.
+2. Run the installer and open **CC Livewire** from Start. Preview installers do not have a Windows publisher certificate, so Windows may show **Unknown publisher**. Only use installers from this repository and respect your device's security policy.
+3. Open **CC LIVEWIRE → Snippets…**, pick an example, and scrub the timeline to see how its graph and keyframes work together. Use **Save as…** to keep your own `.CCLW` copy.
 
-Windows installers are **not Authenticode-signed**. Windows may show an unknown-publisher warning; do not disable system protection or bypass a managed PC's policy. For subsequent updates, Livewire independently verifies the installer against the project's update key and the release version. A missing or invalid signature is not accepted.
+## Will an update interrupt my session?
 
-## About this repository
+**No.** Starting with preview 2, Livewire checks for updates on launch. **Yes** downloads the update and verifies it against Livewire's update key. It **does not close the app**. Save your work and quit when you're ready; installation waits until Livewire is closed. **No** skips the download. You can turn off launch checks in the **CC LIVEWIRE** menu.
 
-This is the public installer, release notes, and issue tracker. The application source is private. Each release has its own changelog; look there for fixes, known issues, and installer assets.
+## Feedback
+
+Found a bug? [Open an issue](https://github.com/1CRWND/cc-livewire-releases/issues/new/choose) with your Livewire version, the steps you took, and what you expected to see. For rendering problems, include your GPU and media type. The [tester guide](TESTING.md) explains what else helps and how to keep private project details out of a report.
+
+This repository hosts public builds, release notes, and feedback. The application source is private.
