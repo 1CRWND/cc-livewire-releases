@@ -1,5 +1,7 @@
 # CC Livewire
 
+**AI disclosure:** CC Livewire is developed with assistance from AI coding tools.
+
 CC Livewire is a Windows motion graphics and compositing app. Build the image in a node graph, then decide when things happen on the timeline. A composition can hold several scenes, so you can edit one shot without losing its place against the soundtrack.
 
 [**Download for Windows**](https://github.com/1CRWND/cc-livewire-releases/releases) · [Release notes](https://github.com/1CRWND/cc-livewire-releases/releases) · [Report a problem](https://github.com/1CRWND/cc-livewire-releases/issues/new/choose)
