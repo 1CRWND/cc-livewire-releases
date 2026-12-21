@@ -9,9 +9,9 @@ CC Livewire is a motion graphics and compositing app for Windows, with preview b
 | Platform | Download | Graphics |
 | --- | --- | --- |
 | Windows 64-bit | [Latest installer (.exe)](https://github.com/1CRWND/cc-livewire-releases/releases/latest/download/CC-Livewire-Setup.exe) | Direct3D 12 |
-| macOS · Apple Silicon | [0.3.3 preview (.dmg)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.3.3/CC-Livewire-0.3.3-macos-arm64.dmg) | Metal |
-| macOS · Intel | [0.3.3 preview (.dmg)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.3.3/CC-Livewire-0.3.3-macos-x86_64.dmg) | Metal |
-| Ubuntu 24.04 · x86-64 | [0.3.3 preview (.deb)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.3.3/CC-Livewire-0.3.3-linux-amd64.deb) | Vulkan |
+| macOS · Apple Silicon | [0.3.3 preview (.dmg)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.4.0/CC-Livewire-0.4.0-macos-arm64.dmg) | Metal |
+| macOS · Intel | [0.3.3 preview (.dmg)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.4.0/CC-Livewire-0.4.0-macos-x86_64.dmg) | Metal |
+| Ubuntu 24.04 · x86-64 | [0.3.3 preview (.deb)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.4.0/CC-Livewire-0.4.0-linux-amd64.deb) | Vulkan |
 
 [All releases](https://github.com/1CRWND/cc-livewire-releases/releases) · [Report a problem](https://github.com/1CRWND/cc-livewire-releases/issues/new/choose)
 
