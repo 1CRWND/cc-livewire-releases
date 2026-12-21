@@ -4,14 +4,22 @@
 
 CC Livewire is a motion graphics and compositing app for Windows, with preview builds for macOS and Linux. Build the image in a node graph, then decide when things happen on the timeline. A composition can hold several scenes, so you can edit one shot without losing its place against the soundtrack.
 
-## Downloads
+## What's new in [0.4.0](https://github.com/1CRWND/cc-livewire-releases/releases/tag/v0.4.0)
+
+- **Compose workspace.** Trim and slip layers, parent them to one another, or group them into precompositions. Apply node-based effects to a single layer or the entire composition.
+- **Timeline editing.** Align, sequence or stagger selected layers. Use markers to jump between beats and collapse keyframes by node to keep busy timelines readable.
+- **Node previews and Properties.** Preview a node or an individual output without rewiring the graph. Filter Properties to show animated or connected inputs and see which node supplies each value.
+- **Project browser and render queue.** Search assets by name or source path. Stop after the current render or retry a failed job without losing pending jobs.
+- **Color and performance.** Color Grade wheels keep their balance when a channel clips, and nearby curve points are easier to select. Posterize runs faster on translucent footage when rendering on the CPU.
+
+## Downloads · 0.4.0
 
 | Platform | Download | Graphics |
 | --- | --- | --- |
-| Windows 64-bit | [Latest installer (.exe)](https://github.com/1CRWND/cc-livewire-releases/releases/latest/download/CC-Livewire-Setup.exe) | Direct3D 12 |
-| macOS · Apple Silicon | [0.3.3 preview (.dmg)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.4.0/CC-Livewire-0.4.0-macos-arm64.dmg) | Metal |
-| macOS · Intel | [0.3.3 preview (.dmg)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.4.0/CC-Livewire-0.4.0-macos-x86_64.dmg) | Metal |
-| Ubuntu 24.04 · x86-64 | [0.3.3 preview (.deb)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.4.0/CC-Livewire-0.4.0-linux-amd64.deb) | Vulkan |
+| Windows 64-bit | [0.4.0 installer (.exe)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.4.0/CC-Livewire-Setup.exe) | Direct3D 12 |
+| macOS · Apple Silicon | [0.4.0 preview (.dmg)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.4.0/CC-Livewire-0.4.0-macos-arm64.dmg) | Metal |
+| macOS · Intel | [0.4.0 preview (.dmg)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.4.0/CC-Livewire-0.4.0-macos-x86_64.dmg) | Metal |
+| Ubuntu 24.04 · x86-64 | [0.4.0 preview (.deb)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.4.0/CC-Livewire-0.4.0-linux-amd64.deb) | Vulkan |
 
 [All releases](https://github.com/1CRWND/cc-livewire-releases/releases) · [Report a problem](https://github.com/1CRWND/cc-livewire-releases/issues/new/choose)
 
@@ -35,7 +43,7 @@ Choose **Start tour** on first launch, or replay it from **CC LIVEWIRE → Getti
 
 **macOS and Linux:** Download new previews manually from the [latest release](https://github.com/1CRWND/cc-livewire-releases/releases/latest).
 
-**Windows:** If your installed version says **3.2.0**, install 0.3.3 or later manually once. That release was renumbered to 0.3.2, so the old updater won't recognize the corrected version as newer.
+**Windows:** If your installed version says **3.2.0**, install the latest Windows build manually once. Version 3.2.0 was renumbered to 0.3.2, so the old updater won't recognize the corrected version as newer.
 
 Otherwise, Livewire checks for updates on launch. Stable builds only offer stable releases. **Yes** downloads the update and verifies it against Livewire's update key. It **does not close the app**. Save your work and quit when you're ready; installation waits until Livewire is closed. **No** skips the download. You can turn off launch checks in **Settings → Updates**.
 
