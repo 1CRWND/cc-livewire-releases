@@ -4,22 +4,33 @@
 
 CC Livewire is a motion graphics and compositing app for Windows, with preview builds for macOS and Linux. Build the image in a node graph, then decide when things happen on the timeline. A composition can hold several scenes, so you can edit one shot without losing its place against the soundtrack.
 
-## What's new in [0.4.0](https://github.com/1CRWND/cc-livewire-releases/releases/tag/v0.4.0)
+## What's new in [0.4.1](https://github.com/1CRWND/cc-livewire-releases/releases/tag/v0.4.1)
 
-- **Compose workspace.** Trim and slip layers, parent them to one another, or group them into precompositions. Apply node-based effects to a single layer or the entire composition.
-- **Timeline editing.** Align, sequence or stagger selected layers. Use markers to jump between beats and collapse keyframes by node to keep busy timelines readable.
-- **Node previews and Properties.** Preview a node or an individual output without rewiring the graph. Filter Properties to show animated or connected inputs and see which node supplies each value.
-- **Project browser and render queue.** Search assets by name or source path. Stop after the current render or retry a failed job without losing pending jobs.
-- **Color and performance.** Color Grade wheels keep their balance when a channel clips, and nearby curve points are easier to select. Posterize runs faster on translucent footage when rendering on the CPU.
+- **Deeper compositing.** Livewire now supports up to 64 nested rendering levels on CPU and GPU. Deep effect chains are less likely to lose map content or switch to CPU rendering.
+- **Fill Layer and Palette Cycle.** Generate a full-frame image in the node graph or PostFX. Rotate linear, angular and diamond gradients, or animate Rings, Phase and Softness across all gradients. Remap an image through six editable colors.
+- **Typography and paths.** Preview your layer text in the font browser, find activated Adobe fonts on Windows, and convert glyphs to Bézier curves with their inner contours intact. Animate paths with the Pen tool.
+- **Fluid Step.** Output an image directly at up to 1024 × 1024, with adjustable emitter radius, turbulence and multiple emitters. Existing point-based setups remain supported.
+- **Points and audio.** Resample outlines with Shape to Points, generate up to 65,536 points on supported nodes, and drive animation with RMS, peak or mean absolute levels using Audio to Value.
+- **Speed and reliability.** Faster geometry queries, collision checks, audio analysis and CPU effects, plus better recovery after interrupted previews. Node help now includes examples.
 
-## Downloads · 0.4.0
+## Downloads · 0.4.1
 
 | Platform | Download | Graphics |
 | --- | --- | --- |
-| Windows 64-bit | [0.4.0 installer (.exe)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.4.0/CC-Livewire-Setup.exe) | Direct3D 12 |
-| macOS · Apple Silicon | [0.4.0 preview (.dmg)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.4.0/CC-Livewire-0.4.0-macos-arm64.dmg) | Metal |
-| macOS · Intel | [0.4.0 preview (.dmg)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.4.0/CC-Livewire-0.4.0-macos-x86_64.dmg) | Metal |
-| Ubuntu 24.04 · x86-64 | [0.4.0 preview (.deb)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.4.0/CC-Livewire-0.4.0-linux-amd64.deb) | Vulkan |
+| Windows 64-bit | [0.4.1 installer (.exe)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.4.1/CC-Livewire-Setup.exe) | Direct3D 12 |
+| macOS · Apple Silicon | [0.4.1 preview (.dmg)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.4.1/CC-Livewire-0.4.1-macos-arm64.dmg) | Metal |
+| macOS · Intel | [0.4.1 preview (.dmg)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.4.1/CC-Livewire-0.4.1-macos-x86_64.dmg) | Metal |
+| Ubuntu 24.04 · x86-64 | [0.4.1 preview (.deb)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.4.1/CC-Livewire-0.4.1-linux-amd64.deb) | Vulkan |
+
+### SHA-256
+
+```
+ed003961228eec6e55eb5659a966a9a19c313431a10326e8e1ca862f7602db5e  CC-Livewire-Setup.exe
+4bb278ca67bd91a23fa46eac3975ab98f21f4f420e6529a2ec0ac15a6403fd95  CC-Livewire-Setup.exe.sig
+e91cca9943846ab5b468ef3d2b06d85444c4922f87d1bde19533ef41903fbed7  CC-Livewire-0.4.1-linux-amd64.deb
+948d40aec548e95062f75df15dbd697c7cba5c918b01f321194dd3cade498370  CC-Livewire-0.4.1-macos-arm64.dmg
+ea8f5ae0a1328be74de38cd9a786be9148b19ab6fc6bdacb8519484fb11271c3  CC-Livewire-0.4.1-macos-x86_64.dmg
+```
 
 [All releases](https://github.com/1CRWND/cc-livewire-releases/releases) · [Report a problem](https://github.com/1CRWND/cc-livewire-releases/issues/new/choose)
 
