@@ -4,32 +4,31 @@
 
 CC Livewire is a motion graphics and compositing app for Windows, with preview builds for macOS and Linux. Build the image in a node graph, then decide when things happen on the timeline. A composition can hold several scenes, so you can edit one shot without losing its place against the soundtrack.
 
-## What's new in [0.4.1](https://github.com/1CRWND/cc-livewire-releases/releases/tag/v0.4.1)
+## What's new in [0.4.2](https://github.com/1CRWND/cc-livewire-releases/releases/tag/v0.4.2)
 
-- **Deeper compositing.** Livewire now supports up to 64 nested rendering levels on CPU and GPU. Deep effect chains are less likely to lose map content or switch to CPU rendering.
-- **Fill Layer and Palette Cycle.** Generate a full-frame image in the node graph or PostFX. Rotate linear, angular and diamond gradients, or animate Rings, Phase and Softness across all gradients. Remap an image through six editable colors.
-- **Typography and paths.** Preview your layer text in the font browser, find activated Adobe fonts on Windows, and convert glyphs to Bézier curves with their inner contours intact. Animate paths with the Pen tool.
-- **Fluid Step.** Output an image directly at up to 1024 × 1024, with adjustable emitter radius, turbulence and multiple emitters. Existing point-based setups remain supported.
-- **Points and audio.** Resample outlines with Shape to Points, generate up to 65,536 points on supported nodes, and drive animation with RMS, peak or mean absolute levels using Audio to Value.
-- **Speed and reliability.** Faster geometry queries, collision checks, audio analysis and CPU effects, plus better recovery after interrupted previews. Node help now includes examples.
+- **Interactive walkthrough.** Build a glowing grid in a separate practice composition. Set keyframes, shape an animation curve, and explore Compose, Export and Snippets. The guide checks your connections as you go.
+- **Clearer guidance.** The guide stays visible while you add nodes, highlights sockets and values, and makes room for wires and Preview. A white pointer and orange outline draw attention to the active Curves control.
+- **Node Browser.** Colored dots show the primary input on the left and output on the right. Hover a node to see the data types.
+- **Dark mode.** Livewire keeps its dark interface even when Windows uses a light theme.
+- **Timeline.** Fixed a case where scrubbing could add an unintended keyframe when a numeric field clamped an interpolated value.
 
-## Downloads · 0.4.1
+## Downloads · 0.4.2
 
 | Platform | Download | Graphics |
 | --- | --- | --- |
-| Windows 64-bit | [0.4.1 installer (.exe)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.4.1/CC-Livewire-Setup.exe) | Direct3D 12 |
-| macOS · Apple Silicon | [0.4.1 preview (.dmg)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.4.1/CC-Livewire-0.4.1-macos-arm64.dmg) | Metal |
-| macOS · Intel | [0.4.1 preview (.dmg)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.4.1/CC-Livewire-0.4.1-macos-x86_64.dmg) | Metal |
-| Ubuntu 24.04 · x86-64 | [0.4.1 preview (.deb)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.4.1/CC-Livewire-0.4.1-linux-amd64.deb) | Vulkan |
+| Windows 64-bit | [0.4.2 installer (.exe)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.4.2/CC-Livewire-Setup.exe) | Direct3D 12 |
+| macOS · Apple Silicon | [0.4.2 preview (.dmg)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.4.2/CC-Livewire-0.4.2-macos-arm64.dmg) | Metal |
+| macOS · Intel | [0.4.2 preview (.dmg)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.4.2/CC-Livewire-0.4.2-macos-x86_64.dmg) | Metal |
+| Ubuntu 24.04 · x86-64 | [0.4.2 preview (.deb)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.4.2/CC-Livewire-0.4.2-linux-amd64.deb) | Vulkan |
 
 ### SHA-256
 
 ```
-ed003961228eec6e55eb5659a966a9a19c313431a10326e8e1ca862f7602db5e  CC-Livewire-Setup.exe
-4bb278ca67bd91a23fa46eac3975ab98f21f4f420e6529a2ec0ac15a6403fd95  CC-Livewire-Setup.exe.sig
-e91cca9943846ab5b468ef3d2b06d85444c4922f87d1bde19533ef41903fbed7  CC-Livewire-0.4.1-linux-amd64.deb
-948d40aec548e95062f75df15dbd697c7cba5c918b01f321194dd3cade498370  CC-Livewire-0.4.1-macos-arm64.dmg
-ea8f5ae0a1328be74de38cd9a786be9148b19ab6fc6bdacb8519484fb11271c3  CC-Livewire-0.4.1-macos-x86_64.dmg
+9c0db26a73b884484bee12e1641df56a410d56ea5efcacad604e7676dbf5f852  CC-Livewire-Setup.exe
+ec6551496540fb357fb8f7de3674fa37024524ee3681bfc091629a503e8a42ad  CC-Livewire-Setup.exe.sig
+507146c37915a0dd48385645b4901dc74bea7934433c58ac050a4008c085052d  CC-Livewire-0.4.2-linux-amd64.deb
+8f8cfdc4c313bc898a9b585f550e247f5eff54cfa2b08251d3d60b98da68455a  CC-Livewire-0.4.2-macos-arm64.dmg
+d124496fb860316afe23c900a54eac89d5bafcba909c18ba7c194d80a2298f18  CC-Livewire-0.4.2-macos-x86_64.dmg
 ```
 
 [All releases](https://github.com/1CRWND/cc-livewire-releases/releases) · [Report a problem](https://github.com/1CRWND/cc-livewire-releases/issues/new/choose)
@@ -48,7 +47,9 @@ Only install builds from this repository and follow your device’s security pol
 
 ## Try your first scene
 
-Choose **Start tour** on first launch, or replay it from **CC LIVEWIRE → Getting started…**. Open **CC LIVEWIRE → Snippets…**, pick an example, and scrub the timeline to see how its graph and keyframes work together. Use **Save as…** to keep your own `.CCLW` copy.
+Choose **Start tour** on first launch, or select **CC LIVEWIRE → Getting started…** to replay the 29-step walkthrough. You’ll animate one rectangle, repeat it across a grid, and add Optical Glow. The lesson creates a separate composition in your project. Save the project to keep your scene.
+
+At the end, choose **Open Snippets** or visit **CC LIVEWIRE → Snippets…** anytime. Search by node name, hover a preview to play it, then choose **Open in new composition** to experiment without changing your grid.
 
 ## Updates
 
