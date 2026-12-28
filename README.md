@@ -4,32 +4,31 @@
 
 CC Livewire is a motion graphics and compositing app for Windows, with preview builds for macOS and Linux. Build the image in a node graph, then decide when things happen on the timeline. A composition can hold several scenes, so you can edit one shot without losing its place against the soundtrack.
 
-## What's new in [0.4.3](https://github.com/1CRWND/cc-livewire-releases/releases/tag/v0.4.3)
+## What's new in [0.5.0](https://github.com/1CRWND/cc-livewire-releases/releases/tag/v0.5.0)
 
-- **Animation.** Stack and keyframe modifiers, drag Point motion paths in the viewport, and stagger or stretch keyframes across properties.
-- **Procedural tools.** Build patterns with Reaction Diffusion, Streamlines, Vector Arrows, L-System, Halftone and Hatch. Combine falloffs with Box Field and Field Stack.
-- **Graph navigation.** Use Ctrl+F to find animated properties and trace dependencies. Press F to frame selected nodes or Shift+F to fit the graph.
-- **Compose.** Parent layers with Alt-drag, align and distribute selections, and navigate nested scenes with breadcrumbs.
-- **Projects and export.** Save numbered versions, collect portable projects, and queue multiple frame ranges or compositions. Export 8-bit and 16-bit PNG sequences.
-- **Performance and recovery.** Faster timeline and graph updates, shared media decoding, lower export memory use, and better recovery from GPU delays and damaged caches.
+- **Fluid 2.** Emit Ink and Smoke from closed shapes, animate obstacles through the flow, and loop simulations without cross-fading rendered frames.
+- **Compose.** Edit layer timing and curves together, retime scenes, and build depth with a 2.5D camera. Layer backgrounds and keyframes now stay inside the timeline.
+- **Edit.** Switch scenes, compare previews side by side, and use the node heatmap to spot expensive operations. Preview controls are centered in both Edit and Compose.
+- **Procedural tools.** Offset paths with Shape Offset, turn instances into editable geometry with Realize Instances, and inspect falloffs with Field Remap and Field Preview.
+- **Searchable Help.** Press F1 to search node documentation, guides and copyable expressions. Try “round” or “posterize time”.
 
-## Downloads · 0.4.3
+## Downloads · 0.5.0
 
 | Platform | Download | Graphics |
 | --- | --- | --- |
-| Windows 64-bit | [0.4.3 installer (.exe)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.4.3/CC-Livewire-Setup.exe) | Direct3D 12 |
-| macOS · Apple Silicon | [0.4.3 preview (.dmg)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.4.3/CC-Livewire-0.4.3-macos-arm64.dmg) | Metal |
-| macOS · Intel | [0.4.3 preview (.dmg)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.4.3/CC-Livewire-0.4.3-macos-x86_64.dmg) | Metal |
-| Ubuntu 24.04 · x86-64 | [0.4.3 preview (.deb)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.4.3/CC-Livewire-0.4.3-linux-amd64.deb) | Vulkan |
+| Windows 64-bit | [0.5.0 installer (.exe)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.5.0/CC-Livewire-Setup.exe) | Direct3D 12 |
+| macOS · Apple Silicon | [0.5.0 preview (.dmg)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.5.0/CC-Livewire-0.5.0-macos-arm64.dmg) | Metal |
+| macOS · Intel | [0.5.0 preview (.dmg)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.5.0/CC-Livewire-0.5.0-macos-x86_64.dmg) | Metal |
+| Ubuntu 24.04 · x86-64 | [0.5.0 preview (.deb)](https://github.com/1CRWND/cc-livewire-releases/releases/download/v0.5.0/CC-Livewire-0.5.0-linux-amd64.deb) | Vulkan |
 
 ### SHA-256
 
 ```
-adb6eedd68a9e502e143aa2f8576a921fb00aee39bbf237dbb550ee9e7109c4d  CC-Livewire-Setup.exe
-a56c57afff1c671e0233fb3cb8c299ac720eac87444fdde1e332506524d2d125  CC-Livewire-Setup.exe.sig
-22f5ec3c5f59ccee7961ba210901841d1a0c7cf92b65161c91b5bcc6101728d5  CC-Livewire-0.4.3-linux-amd64.deb
-166ecd28d316eb18f42a31cbdac1898ac037c9587ccb563388b5fbdf39a344ef  CC-Livewire-0.4.3-macos-arm64.dmg
-2fbe56d28c1de63cf3e34c3561cd67ca45ccefeaeb40faf9b5b14d9a750dc766  CC-Livewire-0.4.3-macos-x86_64.dmg
+4cedf0ac7b730bc5a1ddc8f0852f55e5c393b5d5e51c4ad23fc99716fca2e3d3  CC-Livewire-Setup.exe
+fdd15e2e9fe0aba34b336cf224b15cdf467143e89bfde1d01ffd3849df44e12c  CC-Livewire-Setup.exe.sig
+699298b8716d99bb7be6b9b6efafae2c370dad0792eeb9c80c765d142e16cc41  CC-Livewire-0.5.0-linux-amd64.deb
+b8e91d7115e595db853ce10dee8b2d0589fbcdcb001d909415e84a81a8d18bb6  CC-Livewire-0.5.0-macos-arm64.dmg
+d18320b1c16e386fee459cbdc22ecbcde8a41f79e04e66e195de23e417f41345  CC-Livewire-0.5.0-macos-x86_64.dmg
 ```
 
 [All releases](https://github.com/1CRWND/cc-livewire-releases/releases) · [Report a problem](https://github.com/1CRWND/cc-livewire-releases/issues/new/choose)
